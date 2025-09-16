@@ -1,0 +1,5 @@
+.create-container{ margin-left:auto; }
+.create-btn{ background:#10b981; color:white; border:none; padding:8px 12px; border-radius:6px; cursor:pointer; }
+.create-form{ display:flex; gap:8px; margin-top:8px; flex-wrap:wrap; }
+.create-form input{ padding:6px 8px; border-radius:6px; border:1px solid #e5e7eb; min-width:120px; }
+.create-form button{ padding:6px 10px; border-radius:6px; border:none; cursor:pointer; background:#2563eb; color:white; }
